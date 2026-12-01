@@ -1,0 +1,20 @@
+{
+  "name": "drivemaster-usb-organizer",
+  "version": "1.0.0",
+  "description": "Smart USB flash drive organizer, file explorer, duplicate hunter and smart inbox for all USB drives.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "usb",
+    "pendrive",
+    "organizer",
+    "file-manager",
+    "duplicate-finder",
+    "smart-inbox"
+  ],
+  "author": "Antigravity Pair Programmer",
+  "license": "MIT",
+  "dependencies": {}
+}

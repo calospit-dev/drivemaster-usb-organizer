@@ -1,0 +1,38 @@
+=============================================================
+⚡ GUIDA RAPIDA - DRIVEMASTER USB SMART ORGANIZER UNIVERSALE
+=============================================================
+
+1. COME AVVIARE IL PROGRAMMA:
+   Fai semplicemente doppio clic sul file:
+   --> AVVIA_DRIVEMASTER.bat
+
+   Si aprira' automaticamente la schermata nel tuo browser web 
+   all'indirizzo http://localhost:3855.
+
+2. COME SCEGLIERE LA CHIAVETTA:
+   In alto a destra troverai un menu a tendina che elenca in 
+   automatico tutte le chiavette USB e dischi collegati al PC.
+   Seleziona quella che vuoi gestire!
+
+3. LE FUNZIONI DISPONIBILI:
+   - 📁 ESPLORA & CERCA:
+     Vedi tutte le cartelle e i file, il loro peso in MB/GB e cerchi
+     qualsiasi file all'istante con la barra di ricerca.
+
+   - 📥 SMART INBOX:
+     Trascina i file disordinati nella cartella "00_INBOX_DA_SMISTARE"
+     e premi "Smista Inbox" per archiviarli nelle cartelle corrette.
+
+   - 📦 PROFILI DI ORGANIZZAZIONE:
+     Scegli un profilo (Famiglia, Studio, Lavoro, Creator, Tecnico)
+     per creare l'albero di cartelle perfetto con 1 click senza 
+     cancellare nulla dei tuoi file gia' presenti.
+
+   - 🧹 CACCIA AI DUPLICATI:
+     Trova foto, video o archivi duplicati e recupera giga di memoria
+     cancellando le copie inutili in totale sicurezza.
+
+4. PUOI COPIARLO SU QUALSIASI PENDRIVE:
+   Basta copiare questa cartella "USB_Smart_Organizer_Universale" 
+   su qualsiasi altra chiavetta USB e avviarlo con il file .bat!
+=============================================================
