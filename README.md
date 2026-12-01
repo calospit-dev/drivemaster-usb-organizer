@@ -28,3 +28,8 @@ On Windows, you can also run `AVVIA_DRIVEMASTER.bat`.
 ## License
 
 MIT
+
+## Evolution & Changelog
+
+- **Phase 1 — CLI Prototype:** Initial file scanning and extension-based sorting scripts for USB drives.
+- **Phase 2 — Local Web UI (`v1.0.0`):** Added lightweight Node.js local server, interactive browsing, and Windows quick-launch script (`AVVIA_DRIVEMASTER.bat`).

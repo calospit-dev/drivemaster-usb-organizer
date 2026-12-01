@@ -28,3 +28,8 @@ Su Windows puoi anche avviare direttamente `AVVIA_DRIVEMASTER.bat`.
 ## Licenza
 
 MIT
+
+## Evoluzione e Changelog
+
+- **Fase 1 — Prototipo CLI:** Script iniziali di scansione file e ordinamento per estensione su chiavette USB.
+- **Fase 2 — Interfaccia Web Locale (`v1.0.0`):** Aggiunto server locale Node.js leggero, navigazione interattiva e avvio rapido Windows (`AVVIA_DRIVEMASTER.bat`).
