@@ -2,6 +2,8 @@
 
 # DriveMaster USB Organizer
 
+![Preview](docs/images/preview.jpg)
+
 Utility leggera in Node.js per organizzare, indicizzare e gestire i file sulle chiavette USB.
 
 ## Funzionalità
